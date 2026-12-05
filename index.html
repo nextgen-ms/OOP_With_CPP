@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OOP in C++ | NextGen Academy — Think in Objects. Design Better Software.</title>
+<meta name="description" content="كورس Object-Oriented Programming بلغة C++ من NextGen Academy: شرح عربي عميق، أمثلة عملية، اختبارات بعد كل درس، مشروعات تطبيقية ومتابعة لتقدمك. إعداد وشرح Eng : Muhammad Sayed.">
+<meta name="theme-color" content="#040919">
+<meta property="og:title" content="OOP in C++ — NextGen Academy">
+<meta property="og:description" content="Think in Objects. Design Better Software. تعلم البرمجة كائنية التوجه بلغة C++ من الأساسيات إلى المفاهيم المتقدمة.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/logo.webp">
+<link rel="icon" href="assets/img/logo-sm.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/landing.css">
+</head>
+<body class="home" data-page="home">
+<a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+<main id="main">
+
+<!-- ================= 02 — HERO ================= -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hero-grid"></div>
+    <div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div>
+    <div class="ghost-uml g1"><b>Vehicle</b>+ speed : int<br>+ move()</div>
+    <div class="ghost-uml g2"><b>Account</b>- balance : double<br>+ deposit()</div>
+    <div class="ghost-uml g3"><b>Shape</b>+ area() = 0<br>+ draw()</div>
+  </div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <div class="hero-badges rise" style="--d:100ms">
+        <span class="badge"><span class="dot"></span><span class="en">C++ OOP</span></span>
+        <span class="badge orange"><span class="dot"></span><span class="en">Intensive Course</span></span>
+        <span class="badge"><span class="dot"></span><span class="en">Practical Learning</span></span>
+      </div>
+      <h1 id="hero-title" class="rise" style="--d:220ms">
+        <span class="line">Master <span class="grad-text">Object-Oriented</span></span>
+        <span class="line">Programming with <span class="warm-text">C++</span></span>
+      </h1>
+      <p class="hero-ar rise" style="--d:340ms">انتقل من كتابة الأكواد إلى <span class="warm-text">تصميم البرمجيات</span></p>
+      <p class="hero-p rise" style="--d:440ms">اكتشف عالم <span class="en">Object-Oriented Programming</span> وتعلم كيف تبني برامج منظمة وقابلة للتطوير باستخدام <span class="en">C++</span>، من خلال منهج مكثف يجمع بين الفهم العميق والتطبيق العملي.</p>
+      <div class="hero-cta rise" style="--d:540ms">
+        <a class="btn primary lg" href="learn.html?l=m1-l1" id="hero-start">ابدأ التعلم <i data-ic="arrowLeft" data-cls="arrow"></i></a>
+        <a class="btn ghost lg" href="#curriculum-preview"><i data-ic="list"></i>استكشف المنهج</a>
+      </div>
+      <div class="hero-tag rise" style="--d:620ms"><i></i><span class="en">Think in Objects. Design Better Software.</span></div>
+      <div class="hero-stats rise" style="--d:700ms" id="hero-stats"></div>
+    </div>
+
+    <div class="hv rise" style="--d:400ms" role="img" aria-label="رسم يوضح العلاقة: Class ينتج Objects، ولكل Object خصائص (Attributes) ودوال (Methods)">
+      <svg viewBox="0 0 600 580" xmlns="http://www.w3.org/2000/svg" font-family="JetBrains Mono, Consolas, monospace">
+        <defs>
+          <linearGradient id="gCard" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14297a"/><stop offset="1" stop-color="#0a1740"/></linearGradient>
+          <linearGradient id="gObj" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101f55"/><stop offset="1" stop-color="#08123a"/></linearGradient>
+          <linearGradient id="gHead" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff9a1f"/><stop offset="1" stop-color="#ffc255"/></linearGradient>
+          <linearGradient id="gHeadB" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563ff"/><stop offset="1" stop-color="#27b4ff"/></linearGradient>
+          <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1l8 4-8 4z" fill="#27b4ff"/></marker>
+          <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".55"/></filter>
+        </defs>
+
+        <!-- Class -->
+        <g filter="url(#soft)">
+          <rect x="150" y="8" width="300" height="206" rx="20" fill="url(#gCard)" stroke="#27b4ff" stroke-opacity=".7" stroke-width="1.5"/>
+          <path d="M150 28a20 20 0 0 1 20-20h260a20 20 0 0 1 20 20v34H150z" fill="url(#gHeadB)" opacity=".95"/>
+          <text x="300" y="28" text-anchor="middle" font-size="11" fill="#cfe8ff" letter-spacing="2">«class»</text>
+          <text x="300" y="52" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">Student</text>
+          <text x="172" y="90" font-size="14" fill="#a9d4ff">- name : string</text>
+          <text x="172" y="113" font-size="14" fill="#a9d4ff">- gpa  : double</text>
+          <path d="M150 128h300" stroke="#27b4ff" stroke-opacity=".35"/>
+          <text x="172" y="156" font-size="14" fill="#ffd08a" class="glow-method">+ study()   : void</text>
+          <text x="172" y="180" font-size="14" fill="#ffd08a">+ getGPA()  : double</text>
+          <text x="436" y="86" text-anchor="end" font-size="9.5" fill="#6f8fd0" letter-spacing="1.5">ATTRIBUTES</text>
+          <text x="436" y="150" text-anchor="end" font-size="9.5" fill="#d79a45" letter-spacing="1.5">METHODS</text>
+        </g>
+
+        <!-- arrows -->
+        <path class="flow" d="M270 216 C262 270 150 262 150 326" fill="none" stroke="#27b4ff" stroke-width="2.4" marker-end="url(#ar)"/>
+        <path class="flow" d="M330 216 C338 270 450 262 450 326" fill="none" stroke="#27b4ff" stroke-width="2.4" marker-end="url(#ar)"/>
+        <g>
+          <rect x="226" y="246" width="148" height="30" rx="15" fill="#2a1700" stroke="#ff9a1f"/>
+          <text x="300" y="266" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffc86b">instantiate</text>
+        </g>
+        <circle class="pulse-dot" cx="300" cy="216" r="5" fill="#ff9a1f"/>
+
+        <!-- Object s1 -->
+        <g class="hv-obj" filter="url(#soft)">
+          <rect x="22" y="334" width="256" height="200" rx="18" fill="url(#gObj)" stroke="#ff9a1f" stroke-opacity=".7" stroke-width="1.5"/>
+          <path d="M22 352a18 18 0 0 1 18-18h220a18 18 0 0 1 18 18v22H22z" fill="url(#gHead)"/>
+          <text x="150" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#2a1700">s1 : Student</text>
+          <text x="42" y="402" font-size="13.5" fill="#a9d4ff">name = <tspan fill="#7ee0b0">"Sara"</tspan></text>
+          <text x="42" y="426" font-size="13.5" fill="#a9d4ff">gpa&#160; = <tspan fill="#ffcb5c">3.8</tspan></text>
+          <path d="M22 442h256" stroke="#ff9a1f" stroke-opacity=".3"/>
+          <rect x="40" y="456" width="96" height="28" rx="9" fill="#2a1700" stroke="#ff9a1f" class="glow-method"/><text x="88" y="475" text-anchor="middle" font-size="12.5" fill="#ffc86b">study()</text>
+          <rect x="146" y="456" width="112" height="28" rx="9" fill="#2a1700" stroke="#ff9a1f"/><text x="202" y="475" text-anchor="middle" font-size="12.5" fill="#ffc86b">getGPA()</text>
+          <text x="150" y="518" text-anchor="middle" font-size="10" fill="#6f8fd0" letter-spacing="1.5">OBJECT · OWN STATE</text>
+        </g>
+
+        <!-- Object s2 -->
+        <g class="hv-obj b" filter="url(#soft)">
+          <rect x="322" y="334" width="256" height="200" rx="18" fill="url(#gObj)" stroke="#ff9a1f" stroke-opacity=".7" stroke-width="1.5"/>
+          <path d="M322 352a18 18 0 0 1 18-18h220a18 18 0 0 1 18 18v22H322z" fill="url(#gHead)"/>
+          <text x="450" y="360" text-anchor="middle" font-size="15" font-weight="700" fill="#2a1700">s2 : Student</text>
+          <text x="342" y="402" font-size="13.5" fill="#a9d4ff">name = <tspan fill="#7ee0b0">"Omar"</tspan></text>
+          <text x="342" y="426" font-size="13.5" fill="#a9d4ff">gpa&#160; = <tspan fill="#ffcb5c">3.2</tspan></text>
+          <path d="M322 442h256" stroke="#ff9a1f" stroke-opacity=".3"/>
+          <rect x="340" y="456" width="96" height="28" rx="9" fill="#2a1700" stroke="#ff9a1f"/><text x="388" y="475" text-anchor="middle" font-size="12.5" fill="#ffc86b">study()</text>
+          <rect x="446" y="456" width="112" height="28" rx="9" fill="#2a1700" stroke="#ff9a1f" class="glow-method"/><text x="502" y="475" text-anchor="middle" font-size="12.5" fill="#ffc86b">getGPA()</text>
+          <text x="450" y="518" text-anchor="middle" font-size="10" fill="#6f8fd0" letter-spacing="1.5">OBJECT · OWN STATE</text>
+        </g>
+      </svg>
+      <span class="float f1"><i data-ic="lock"></i>Encapsulation</span>
+      <span class="float f2"><i data-ic="inheritance"></i>Inheritance</span>
+      <span class="float f3"><i data-ic="shapes"></i>Polymorphism</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 — COURSE INTRO ================= -->
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container intro-grid">
+    <div class="intro-text reveal">
+      <span class="eyebrow">About the course</span>
+      <h2 id="about-title">ما هو كورس <span class="en grad-text">OOP in C++</span>؟</h2>
+      <p>هو كورس مكثف يعلّمك <strong>طريقة التفكير</strong> قبل الصيغة: كيف تنظر إلى أي مشكلة كمجموعة من الكائنات (<span class="en">Objects</span>) لكل منها بياناتها وسلوكها، وكيف تترجم هذا التفكير إلى كود <span class="en">C++</span> نظيف ومنظم.</p>
+      <p>لن تتوقف عند تعريف <span class="en">class</span> وكتابة <span class="en">constructor</span>؛ بل ستفهم <strong>لماذا</strong> وُجد كل مفهوم، <strong>ومتى</strong> تستخدمه، <strong>وما بدائله</strong>، وكيف يتصرف في الذاكرة، وأين يخطئ المبتدئون.</p>
+      <p>تُعد <span class="en">OOP</span> من أهم أسس تطوير البرمجيات؛ فهي لغة التصميم المشتركة في الأنظمة الكبيرة، والمدخل الطبيعي لفهم <span class="en">Design Patterns</span> و<span class="en">Software Architecture</span>.</p>
+      <ul class="checks">
+        <li><i data-ic="checkCircle"></i>شرح عربي عميق مع الإبقاء على المصطلحات التقنية بالإنجليزية</li>
+        <li><i data-ic="checkCircle"></i>رسومات توضيحية وأمثلة <span class="en">C++</span> متدرجة بعد كل مفهوم</li>
+        <li><i data-ic="checkCircle"></i>اختبارات وتمارين بعد كل درس ومشروعات تطبيقية</li>
+      </ul>
+    </div>
+    <div class="intro-panel reveal" style="--d:150ms" aria-label="مثال مصغر على Class في C++">
+      <div class="panel-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<pre class="code-mini"><span class="c">// من البيانات المتناثرة…</span>
+<span class="t">string</span> name1; <span class="t">double</span> bal1;
+<span class="t">string</span> name2; <span class="t">double</span> bal2;
+
+<span class="c">// …إلى كائن يحمي حالته ويعرف سلوكه</span>
+<span class="k">class</span> <span class="t">Account</span> {
+<span class="k">private</span>:
+    <span class="t">double</span> balance;
+<span class="k">public</span>:
+    <span class="k">explicit</span> <span class="t">Account</span>(<span class="t">double</span> b);
+    <span class="t">void</span> deposit(<span class="t">double</span> amount);
+    <span class="t">double</span> getBalance() <span class="k">const</span>;
+};</pre>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 — WHY OOP ================= -->
+<section class="section alt" id="why" aria-labelledby="why-title">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Why learn OOP?</span>
+      <h2 id="why-title">لماذا تتعلم <span class="en grad-text">OOP</span>؟</h2>
+      <p>لأنها الفارق بين برنامج يعمل اليوم، وبرنامج يمكن تطويره وصيانته بعد سنة.</p>
+    </div>
+    <div class="grid c3">
+      <article class="card reveal"><div class="card-icon"><i data-ic="layers"></i></div><h3>كتابة كود منظم</h3><p>تقسم النظام إلى <span class="en">classes</span> صغيرة لكل منها مسؤولية واضحة، فيسهل فهمه وقراءته.</p></article>
+      <article class="card reveal" style="--d:80ms"><div class="card-icon warm"><i data-ic="repeat"></i></div><h3>إعادة استخدام الكود</h3><p>عبر <span class="en">Inheritance</span> و<span class="en">Composition</span> تبني على ما كتبته بدلًا من تكراره.</p></article>
+      <article class="card reveal" style="--d:160ms"><div class="card-icon"><i data-ic="wrench"></i></div><h3>سهولة الصيانة والتطوير</h3><p>عند تغيّر المتطلبات تعدّل <span class="en">class</span> واحدًا بدل البحث في مئات الأسطر المتناثرة.</p></article>
+      <article class="card reveal"><div class="card-icon warm"><i data-ic="building"></i></div><h3>بناء أنظمة كبيرة</h3><p>الأنظمة التي يعمل عليها فريق كامل تحتاج حدودًا واضحة بين الأجزاء، وهذا ما تمنحه <span class="en">OOP</span>.</p></article>
+      <article class="card reveal" style="--d:80ms"><div class="card-icon"><i data-ic="brain"></i></div><h3>فهم تصميم البرمجيات</h3><p>تتعلم كيف تنمذج الواقع وتحدد العلاقات بين الكائنات وتختار التصميم الأنسب.</p></article>
+      <article class="card reveal" style="--d:160ms"><div class="card-icon warm"><i data-ic="rocket"></i></div><h3>الاستعداد للتصميم الاحترافي</h3><p>فهم الأصناف والعلاقات وتعدد الأشكال هو الجسر بين كتابة الأكواد وتصميم أنظمة أكبر.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 — WHAT YOU WILL LEARN ================= -->
+<section class="section" id="learn" aria-labelledby="learn-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">What you will learn</span>
+      <h2 id="learn-title">ماذا ستتعلم داخل الكورس؟</h2>
+      <p>عشرة محاور تغطي <span class="en">OOP</span> من الأساس حتى التصميم الاحترافي.</p>
+    </div>
+    <div class="grid c4" id="topics"></div>
+  </div>
+</section>
+
+<!-- ================= 06 — JOURNEY ================= -->
+<section class="section alt" id="journey" aria-labelledby="journey-title">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Course journey</span>
+      <h2 id="journey-title">رحلتك داخل الكورس</h2>
+      <p>مسار متدرج، كل مرحلة تبني على التي قبلها.</p>
+    </div>
+    <div class="journey" id="journey-line">
+      <div class="prog" id="journey-prog"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 07 — CURRICULUM PREVIEW ================= -->
+<section class="section" id="curriculum-preview" aria-labelledby="cur-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Curriculum</span>
+      <h2 id="cur-title">نظرة على المنهج</h2>
+      <p>سبع وحدات متكاملة. كل وحدة تحتوي على دروس مفصلة، وتطبيقات، ومراجعة.</p>
+    </div>
+    <div class="grid c4" id="mod-grid"></div>
+    <div style="text-align:center;margin-top:2.5rem" class="reveal">
+      <a class="btn primary lg" href="curriculum.html"><i data-ic="list"></i>عرض المنهج كاملًا</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 08 — LEARNING EXPERIENCE ================= -->
+<section class="section alt" id="features" aria-labelledby="feat-title">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">Learning experience</span>
+      <h2 id="feat-title">بيئة تعلم مصممة للفهم العميق</h2>
+      <p>كل ما تحتاجه لتذاكر وتتدرب وتراجع في مكان واحد.</p>
+    </div>
+    <div class="exp-grid">
+      <div class="exp reveal"><span class="ic"><i data-ic="pencil"></i></span><div><b>شرح عربي تفصيلي</b><span>مصطلحات إنجليزية وشرح عربي يربط كل فكرة بسببها.</span></div></div>
+      <div class="exp reveal" style="--d:60ms"><span class="ic"><i data-ic="code"></i></span><div><b>أمثلة C++ كثيرة</b><span>أمثلة متدرجة مع شرح خطوة بخطوة والناتج المتوقع، وزر نسخ لكل كود.</span></div></div>
+      <div class="exp reveal" style="--d:120ms"><span class="ic"><i data-ic="tree"></i></span><div><b>رسومات توضيحية</b><span>UML ومخططات ذاكرة وأشجار وراثة تفاعلية قابلة للتكبير.</span></div></div>
+      <div class="exp reveal" style="--d:180ms"><span class="ic"><i data-ic="checkCircle"></i></span><div><b>اختبارات بعد كل درس</b><span>تصحيح فوري مع تفسير الإجابة الصحيحة والخاطئة.</span></div></div>
+      <div class="exp reveal"><span class="ic"><i data-ic="puzzle"></i></span><div><b>تمارين متنوعة</b><span>توقع الناتج، اكتشف الخطأ، أكمل الكود، ومسائل تصميم.</span></div></div>
+      <div class="exp reveal" style="--d:60ms"><span class="ic"><i data-ic="rocket"></i></span><div><b>مشروعات تطبيقية</b><span>من مشروعات مبتدئة إلى مشروع نهائي متكامل.</span></div></div>
+      <div class="exp reveal" style="--d:120ms"><span class="ic"><i data-ic="refresh"></i></span><div><b>مراجعات وامتحانات شاملة</b><span>مراجعة لكل وحدة وامتحان نهائي مبني على أسئلة الدروس.</span></div></div>
+      <div class="exp reveal" style="--d:180ms"><span class="ic"><i data-ic="chart"></i></span><div><b>متابعة تقدم الطالب</b><span>لوحة تحسب من نشاطك الفعلي وتكشف نقاط ضعفك.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 09 — PROJECTS ================= -->
+<section class="section" id="projects" aria-labelledby="proj-title">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Projects showcase</span>
+      <h2 id="proj-title">مشروعات ستبنيها بنفسك</h2>
+      <p>تنتقل من فئات صغيرة إلى أنظمة كاملة تستخدم كل مبادئ <span class="en">OOP</span> معًا.</p>
+    </div>
+    <div class="grid c3">
+      <article class="card proj-card reveal"><div class="proj-art"><i class="icon-holder" data-ic="bank" data-cls="big"></i><span class="badge orange lv en">Advanced</span></div><div class="proj-body"><h3>Banking Management System</h3><p>حسابات وعملاء ومعاملات مع توريث أنواع الحسابات وحماية الرصيد.</p><div class="classes"><span>Customer</span><span>Account</span><span>Transaction</span></div></div></article>
+      <article class="card proj-card reveal" style="--d:80ms"><div class="proj-art w"><i data-ic="book" data-cls="big"></i><span class="badge lv en">Intermediate</span></div><div class="proj-body"><h3>Library Management System</h3><p>كتب وأعضاء وإعارات، مع علاقات <span class="en">Aggregation</span> و<span class="en">Association</span>.</p><div class="classes"><span>Book</span><span>Member</span><span>Loan</span></div></div></article>
+      <article class="card proj-card reveal" style="--d:160ms"><div class="proj-art"><i data-ic="school" data-cls="big"></i><span class="badge lv en">Intermediate</span></div><div class="proj-body"><h3>School Management System</h3><p>طلاب ومعلمون وفصول ومواد، مع هرم وراثة للأشخاص.</p><div class="classes"><span>Person</span><span>Student</span><span>Teacher</span></div></div></article>
+      <article class="card proj-card reveal"><div class="proj-art w"><i data-ic="briefcase" data-cls="big"></i><span class="badge lv en">Intermediate</span></div><div class="proj-body"><h3>Employee Management System</h3><p>أنواع موظفين برواتب مختلفة تُحسب بوليمورفيزم.</p><div class="classes"><span>Employee</span><span>Manager</span><span>Payroll</span></div></div></article>
+      <article class="card proj-card reveal" style="--d:80ms"><div class="proj-art"><i data-ic="cart" data-cls="big"></i><span class="badge orange lv en">Advanced</span></div><div class="proj-body"><h3>E-Commerce System</h3><p>منتجات وسلة وطلبات وطرق دفع قابلة للتوسع.</p><div class="classes"><span>Product</span><span>Cart</span><span>Payment</span></div></div></article>
+      <article class="card proj-card reveal" style="--d:160ms"><div class="proj-art w"><i data-ic="hotel" data-cls="big"></i><span class="badge orange lv en">Advanced</span></div><div class="proj-body"><h3>Hotel Management System</h3><p>غرف وحجوزات ونزلاء، مع تصميم يسهل إضافة أنواع جديدة.</p><div class="classes"><span>Room</span><span>Booking</span><span>Guest</span></div></div></article>
+    </div>
+    <div style="text-align:center;margin-top:2.5rem" class="reveal"><a class="btn ghost" href="projects.html">كل المشروعات والمشروع النهائي <i data-ic="arrowLeft" data-cls="arrow"></i></a></div>
+  </div>
+</section>
+
+<!-- ================= 10 — INSTRUCTOR ================= -->
+<section class="section alt" id="instructor" aria-labelledby="inst-title">
+  <div class="container inst-wrap">
+    <div class="inst-photo reveal">
+      <div class="frame"><img src="assets/img/instructor.webp" alt="Eng : Muhammad Sayed" width="800" height="1202" loading="lazy"></div>
+      <div class="chip"><b class="en">Eng : Muhammad Sayed</b><small class="en">Founder of NextGen Academy</small></div>
+    </div>
+    <div class="inst-text reveal" style="--d:120ms">
+      <span class="eyebrow">About the instructor</span>
+      <h2 id="inst-title" class="en" style="direction:ltr;text-align:start">Eng : <span class="grad-text">Muhammad Sayed</span></h2>
+      <div class="roles"><span class="badge orange">Founder of NextGen Academy</span><span class="badge">Programming Instructor</span><span class="badge">Software Development Educator</span></div>
+      <p>مؤسس <span class="en">NextGen Academy</span> ومعلّم برمجة يهتم بتعليم تطوير البرمجيات بأسلوب يربط الفكرة بسببها قبل أن يعرض صيغتها.</p>
+      <p><strong>الرؤية التعليمية:</strong> أن يخرج الطالب من الكورس وهو يفكر كمصمم برمجيات، لا كمن يحفظ قواعد لغة.</p>
+      <div class="philo">
+        <div class="card"><h4>الفهم قبل الحفظ</h4><p>كل مفهوم يُشرح بالمشكلة التي يحلها أولًا ثم بطريقة كتابته.</p></div>
+        <div class="card"><h4>التطبيق العملي</h4><p>بعد كل درس أمثلة وتمارين واختبار، ثم مشروعات تجمع المفاهيم معًا.</p></div>
+        <div class="card"><h4>شرح متدرج وعميق</h4><p>من المثال البسيط إلى الواقعي، مع الأخطاء الشائعة وأفضل الممارسات.</p></div>
+        <div class="card"><h4>ربط المفاهيم</h4><p>كل درس يبني على ما قبله ويمهد لما بعده.</p></div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:.8rem;align-items:center"><a class="btn ghost" href="instructor.html">المزيد عن المهندس <i data-ic="arrowLeft" data-cls="arrow"></i></a><div class="social-row" id="inst-social"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 11 — ACADEMY ================= -->
+<section class="section" id="academy" aria-labelledby="acad-title">
+  <div class="container">
+    <div class="academy-band reveal">
+      <div class="academy-grid">
+        <img src="assets/img/logo.webp" alt="شعار NextGen Academy" loading="lazy" width="640" height="500">
+        <div>
+          <span class="eyebrow">NextGen Academy</span>
+          <h2 id="acad-title" class="en" style="direction:ltr;text-align:start"><span class="warm-text">Learn.</span> <span class="grad-text">Build.</span> Innovate.</h2>
+          <p style="color:var(--muted)">أكاديمية تقنية تؤمن أن التعلم الحقيقي يجمع بين <strong style="color:#fff">الفهم</strong> و<strong style="color:#fff">البناء</strong> و<strong style="color:#fff">الابتكار</strong>. رسالتها أن تقدّم محتوى تعليميًا منظمًا وعميقًا يحوّل الطالب من مستهلك للمعلومة إلى صانع للبرمجيات.</p>
+          <div class="areas">
+            <div><i data-ic="code"></i>البرمجة وتطوير البرمجيات</div>
+            <div><i data-ic="database"></i>قواعد البيانات والأنظمة</div>
+            <div><i data-ic="network"></i>الخوارزميات وهياكل البيانات</div>
+            <div><i data-ic="brain"></i>الذكاء الاصطناعي</div>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:.8rem"><a class="btn ghost" href="academy.html">عن الأكاديمية <i data-ic="arrowLeft" data-cls="arrow"></i></a><span id="academy-visit"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 12 — FAQ ================= -->
+<section class="section alt" id="faq" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="section-head center reveal">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faq-title">أسئلة شائعة</h2>
+    </div>
+    <div class="faq reveal">
+      <details><summary>هل الكورس مناسب للمبتدئين؟<i data-ic="chevDown"></i></summary><div class="ans"><p>نعم، إن كنت تعرف أساسيات <span class="en">C++</span> مثل المتغيرات والشروط والحلقات والدوال. يبدأ الكورس من «لماذا نحتاج OOP» ويتدرج خطوة خطوة. وإن لم تتعلم هذه الأساسيات بعد فراجعها أولًا ثم ابدأ.</p></div></details>
+      <details><summary>هل أحتاج إلى خبرة سابقة في OOP؟<i data-ic="chevDown"></i></summary><div class="ans"><p>لا. لا يفترض الكورس أي معرفة سابقة بـ <span class="en">OOP</span>، فالوحدة الأولى مخصصة لبناء الفكرة من الصفر قبل كتابة أي <span class="en">class</span>.</p></div></details>
+      <details><summary>هل الشرح باللغة العربية؟<i data-ic="chevDown"></i></summary><div class="ans"><p>نعم، الشرح بالكامل بالعربية، مع الإبقاء على المصطلحات التقنية والكلمات المحجوزة في <span class="en">C++</span> بالإنجليزية كما تراها في الكود والمراجع.</p></div></details>
+      <details><summary>هل توجد تطبيقات عملية؟<i data-ic="chevDown"></i></summary><div class="ans"><p>نعم. كل وحدة تنتهي بتطبيقات واقعية، وهناك اثنا عشر مشروعًا متدرجًا من المبتدئ إلى المتقدم، ثم مشروع نهائي متكامل.</p></div></details>
+      <details><summary>هل توجد اختبارات بعد كل درس؟<i data-ic="chevDown"></i></summary><div class="ans"><p>نعم. كل درس منشور ينتهي بتمارين واختبار بتصحيح فوري، وتُحفظ محاولاتك وأخطاؤك لتراجعها لاحقًا. هناك أيضًا مراجعة لكل وحدة وامتحان نهائي مبني على أسئلة الدروس.</p></div></details>
+      <details><summary>ما الفرق بين <span class="en">Procedural Programming</span> وOOP؟<i data-ic="chevDown"></i></summary><div class="ans"><p>في البرمجة الإجرائية تدور الفكرة حول <strong>دوال</strong> تعمل على بيانات منفصلة عنها. أما في <span class="en">OOP</span> فتدور حول <strong>كائنات</strong> تجمع بياناتها ودوالها معًا وتحمي حالتها. الفرق يظهر بوضوح كلما كبر البرنامج، وهو موضوع دروس كاملة في الوحدة الأولى.</p></div></details>
+      <details><summary>هل يمكنني مراجعة الدروس؟<i data-ic="chevDown"></i></summary><div class="ans"><p>بالتأكيد. تستطيع الرجوع لأي درس في أي وقت، ووضع علامة مرجعية (<span class="en">Bookmark</span>)، والبحث داخل الدروس، ومراجعة أخطائك السابقة، والاطلاع على قاموس المصطلحات.</p></div></details>
+      <details><summary>ماذا سأستطيع بناءه بعد إتمام الكورس؟<i data-ic="chevDown"></i></summary><div class="ans"><p>ستقدر على تصميم وتنفيذ أنظمة كاملة مثل نظام بنك أو مكتبة أو فندق أو متجر إلكتروني بتسلسل وراثة وعلاقات واضحة وكود قابل للصيانة، مع فهم أسس الانتقال إلى <span class="en">Design Patterns</span> و<span class="en">Software Architecture</span>.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact" aria-labelledby="contact-title">
+  <div class="container contact-box reveal">
+    <span class="eyebrow">Contact</span>
+    <h2 id="contact-title">تواصل معنا</h2>
+    <p style="color:var(--muted);font-size:1.08rem">لأي استفسار عن الكورس أو الأكاديمية، يمكنك التواصل مباشرة عبر القنوات التالية.</p>
+    <div class="social-row" id="contact-social"></div>
+  </div>
+</section>
+
+<!-- ================= 13 — FINAL CTA ================= -->
+<section class="final-cta" aria-labelledby="cta-title">
+  <div class="container reveal">
+    <h2 id="cta-title">Your Journey to <span class="warm-text">Professional C++</span> Development Starts Here.</h2>
+    <p>ابدأ رحلتك في فهم وتصميم البرمجيات باستخدام <span class="en">OOP</span>.</p>
+    <a class="btn accent lg" href="learn.html?l=m1-l1" id="final-start">ابدأ التعلم الآن <i data-ic="arrowLeft" data-cls="arrow"></i></a>
+  </div>
+</section>
+
+</main>
+
+<script defer src="js/config.js"></script>
+<script defer src="js/icons.js"></script>
+<script defer src="js/store.js"></script>
+<script defer src="js/data/manifest.js"></script>
+<script defer src="js/data/curriculum.js"></script>
+<script defer src="js/ui.js"></script>
+<script defer src="js/landing.js"></script>
+</body>
+</html>

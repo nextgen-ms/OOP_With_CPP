@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>بيئة الدروس | OOP in C++ — NextGen Academy</title>
+<meta name="description" content="بيئة تعلم تفاعلية لكورس OOP in C++ من NextGen Academy: قائمة وحدات متعددة المستويات، فهرس لكل درس، رسومات تفاعلية، أكواد قابلة للنسخ، تمارين واختبارات.">
+<meta name="theme-color" content="#040919">
+<link rel="icon" href="assets/img/logo-sm.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/learn.css">
+</head>
+<body class="learn" data-page="learn" data-header="solid" data-footer="none">
+<a class="skip-link" href="#lesson">تخطَّ إلى الدرس</a>
+
+<div class="read-prog" aria-hidden="true"><i id="read-prog"></i></div>
+
+<div class="learn-bar mob-only" id="learn-bar">
+  <button type="button" class="btn ghost sm" id="open-side"><i data-ic="list"></i>المنهج</button>
+  <button type="button" class="btn ghost sm" id="open-search"><i data-ic="search"></i>بحث</button>
+  <button type="button" class="btn ghost sm" id="open-toc"><i data-ic="toc"></i>فهرس الدرس</button>
+</div>
+
+<div class="learn-shell" id="shell">
+  <aside class="side" id="side" aria-label="قائمة وحدات الكورس">
+    <div class="side-top">
+      <button type="button" class="side-search" id="side-search"><i data-ic="search"></i><span>ابحث داخل الدروس</span><kbd class="desk-only">Ctrl K</kbd></button>
+      <div class="side-prog">
+        <div class="row"><span>تقدمك في الدروس المنشورة</span><span id="side-pct">0%</span></div>
+        <div class="bar warm"><i id="side-bar"></i></div>
+      </div>
+      <div class="side-tools">
+        <button type="button" class="chip-btn" id="f-bm"><i data-ic="bookmark"></i>المحفوظة</button>
+        <button type="button" class="chip-btn" id="f-rev"><i data-ic="refresh"></i>تحتاج مراجعة</button>
+        <a class="chip-btn" href="dashboard.html"><i data-ic="chart"></i>لوحتي</a>
+      </div>
+    </div>
+    <nav class="nav-mods" id="nav-mods" aria-label="الوحدات والدروس"></nav>
+  </aside>
+  <div class="side-backdrop" id="side-bg"></div>
+
+  <main class="lesson" id="lesson" tabindex="-1"></main>
+
+  <aside class="toc" id="toc" aria-label="فهرس الدرس الحالي"></aside>
+</div>
+
+<script defer src="js/config.js"></script>
+<script defer src="js/icons.js"></script>
+<script defer src="js/store.js"></script>
+<script defer src="js/data/manifest.js"></script>
+<script defer src="js/data/curriculum.js"></script>
+<script defer src="js/cpp-highlight.js"></script>
+<script defer src="js/diagrams.js"></script>
+<script defer src="js/ui.js"></script>
+<script defer src="js/render.js"></script>
+<script defer src="js/quiz.js"></script>
+<script defer src="js/learn.js"></script>
+</body>
+</html>
